@@ -43,3 +43,7 @@ To run it on a schedule, use a launchd agent that calls `uv run /full/path/to/go
 ```sh
 uv run test_goodlinks2obsidian.py
 ```
+
+## License
+
+[MIT](LICENSE)
