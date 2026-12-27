@@ -1,0 +1,10 @@
+__pycache__/
+*.py[oc]
+.venv
+.env
+.DS_Store
+test-output/
+
+# Personal, not for the public repo
+handoff.md
+*.plist
