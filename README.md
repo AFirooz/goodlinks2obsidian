@@ -21,7 +21,7 @@ with your highlights in their original colors.
    OBSIDIAN_DIR="/Users/you/path/to/vault/GoodLinks"
    ```
 
-2. Tag articles `obsidian` in GoodLinks, after you finish highlighting them.
+2. In GoodLinks, tag articles `obsidian` and mark them as read when you finish them. Unread articles are skipped.
 3. Run it:
 
    ```sh
@@ -30,7 +30,7 @@ with your highlights in their original colors.
 
 | Tag | Meaning |
 |---|---|
-| `obsidian` | Waiting to be exported |
+| `obsidian` | Waiting to be exported, once marked as read |
 | `obsidian-moved` | Exported |
 | `obsidian-failed` | Failed. Change it back to `obsidian` to retry |
 

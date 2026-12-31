@@ -4,7 +4,7 @@
 # dependencies = ["beautifulsoup4>=4.12", "markdownify>=1.0", "python-dotenv>=1.0", "pyyaml>=6.0"]
 # ///
 """
-Move GoodLinks articles tagged `obsidian` into an Obsidian folder as .md notes.
+Move read GoodLinks articles tagged `obsidian` into an Obsidian folder as .md notes.
 
 .env next to this script:
     OBSIDIAN_DIR=/Users/you/path/to/vault/GoodLinks
@@ -306,7 +306,7 @@ def export(link):
 
 def main():
     OBSIDIAN_DIR.mkdir(parents=True, exist_ok=True)
-    for link in gl("link", "search", "--tag", SOURCE_TAG, "--limit", "1000")["data"]:
+    for link in gl("link", "search", "--tag", SOURCE_TAG, "--read", "--limit", "1000")["data"]:
         title = link.get("title") or link["url"]
         try:
             export(link)
